@@ -3,3 +3,7 @@
 *.glb binary
 *.br binary
 *.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.gz binary
