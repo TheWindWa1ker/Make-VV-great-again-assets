@@ -1,0 +1,5 @@
+# 大素材用 Git LFS；二进制文件不做换行转换与文本 diff
+*.pak filter=lfs diff=lfs merge=lfs -text
+*.glb binary
+*.br binary
+*.png binary
